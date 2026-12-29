@@ -66,8 +66,8 @@ Fourteen read-only Frida modules that observe Android runtime security indicator
 A Linux-based iOS research platform that combines a simulated device environment with static IPA analysis, covering App Transport Security, entitlements, Mach-O binaries, secrets and privacy manifests.<br>
 `Python` `FastAPI` `YARA` `LIEF` · Status: early development
 
-### [Android Security Field Manual](https://uday-g6.github.io/androidsecuritynotes/)
-A study reference of 93 topics and 11 hands-on labs, from Android architecture and app components to safe testing practice. [View source](https://github.com/uday-g6/androidsecuritynotes)<br>
+### [Android Security Field Manual](https://uday-g6.github.io/android-security-learning/)
+A study reference of 93 topics and 11 hands-on labs, from Android architecture and app components to safe testing practice. [View source](https://github.com/uday-g6/android-security-learning)<br>
 `HTML` `GitHub Pages`
 
 ## Get in Touch
