@@ -1,8 +1,8 @@
 # Hi, I'm Uday G
 
-**Security Test Engineer · Android & iOS Application Security**
+**Security Test Engineer · Android Application Security · Mobile VAPT · API Security**
 
-I test mobile applications for security weaknesses, validate what I find, and work with developers until it is fixed. I'm based in Bengaluru, India, and building toward Application Security and Product Security.
+I test Android applications and REST APIs for security weaknesses, validate findings manually, and support developers through remediation and retesting. Based in Bengaluru, India.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-udayg.netlify.app-0F766E?style=flat-square&logo=netlify&logoColor=white)](https://udayg.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fuday--g---0A66C2?style=flat-square)](https://www.linkedin.com/in/uday-g-)
@@ -10,69 +10,48 @@ I test mobile applications for security weaknesses, validate what I find, and wo
 ## About Me
 
 - Security Test Engineer at **WizzyBox Private Limited**, with 1+ year of hands-on security testing experience
-- Focused on **Android and iOS VAPT**, mainly for banking and financial applications
-- Work across the full assessment cycle: static analysis, dynamic testing, manual validation, CVSS-rated reporting, remediation support and retesting
-- Growing in secure code review and security engineering, with Product Security as the long-term direction
+- Focused on **Android application security and Mobile VAPT** in the banking and financial services domain
+- Android work covers static and dynamic testing, manual validation, CVSS-rated reporting, remediation support and retesting
+- iOS experience covers static IPA security assessment
 
-## Mobile Application Security
+## What I Work On
 
-| Area | What I work on |
+| Area | Experience |
 | :--- | :--- |
-| **Static analysis** | APK/IPA analysis, reverse engineering, hardcoded secrets, insecure storage, cryptography review |
-| **Dynamic analysis** | Runtime testing with Frida and ADB, SSL pinning, root and emulator detection, anti-debugging checks |
-| **Platform security** | Exported components, manifest configuration, app integrity and signing |
-| **Web and API** | OWASP Top 10 testing, traffic interception, access control and session checks |
-| **Standards** | OWASP MASVS, OWASP MASTG (formerly MSTG), OWASP Mobile Top 10 |
+| **Android static analysis** | APK reverse engineering, manifest and exported component review, hardcoded secrets, insecure storage, weak cryptography |
+| **Android dynamic analysis** | Frida-based testing of SSL pinning, root and emulator detection, and anti-hooking controls |
+| **App integrity** | Smali modification, APK rebuilding and re-signing to test tamper detection |
+| **API security** | REST API testing: authentication and authorization, BOLA/IDOR, token reuse after logout, input validation |
+| **iOS** | Static IPA security assessment |
+| **Reporting** | Proof of concept, CVSS severity, CWE references, remediation guidance, retesting |
 
-## Tools & Skills
+## Tools & Standards
 
-**Mobile security**<br>
-![Android VAPT](https://img.shields.io/badge/Android_VAPT-1F2937?style=flat-square&logo=android&logoColor=3DDC84)
-![iOS VAPT](https://img.shields.io/badge/iOS_VAPT-1F2937?style=flat-square&logo=apple&logoColor=white)
-![APK/IPA Analysis](https://img.shields.io/badge/APK%2FIPA_Analysis-1F2937?style=flat-square)
+- **Mobile:** MobSF, JADX, Apktool, Frida, ADB, Radare2, apksigner, Android Studio
+- **API and web:** Burp Suite, OWASP ZAP, SQLmap (lab use)
+- **Other:** OpenSSL, Git, basic Python and Bash
+- **Standards:** OWASP Mobile Top 10, OWASP API Security Top 10, CVSS, CWE; familiar with OWASP MASVS and MASTG
 
-**Dynamic analysis**<br>
-![Frida](https://img.shields.io/badge/Frida-1F2937?style=flat-square)
-![ADB](https://img.shields.io/badge/ADB-1F2937?style=flat-square&logo=android&logoColor=3DDC84)
+## Currently Learning
 
-**Static analysis**<br>
-![MobSF](https://img.shields.io/badge/MobSF-1F2937?style=flat-square)
-![JADX](https://img.shields.io/badge/JADX-1F2937?style=flat-square)
-![Apktool](https://img.shields.io/badge/Apktool-1F2937?style=flat-square)
-![Radare2](https://img.shields.io/badge/Radare2-1F2937?style=flat-square)
+- Java secure code review
+- Semgrep and practical SAST
+- Software Composition Analysis (SCA)
+- Secrets detection
 
-**Web and API testing**<br>
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-1F2937?style=flat-square&logo=burpsuite&logoColor=FF6633)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-1F2937?style=flat-square&logo=zap&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-1F2937?style=flat-square)
-
-**Security engineering**<br>
-![Secure Code Review](https://img.shields.io/badge/Secure_Code_Review-1F2937?style=flat-square)
-![OWASP MASVS](https://img.shields.io/badge/OWASP_MASVS-1F2937?style=flat-square&logo=owasp&logoColor=white)
-![OWASP MASTG](https://img.shields.io/badge/OWASP_MASTG-1F2937?style=flat-square&logo=owasp&logoColor=white)
-
-**Also used**<br>
-![OpenSSL](https://img.shields.io/badge/OpenSSL-1F2937?style=flat-square&logo=openssl&logoColor=white)
-![apksigner](https://img.shields.io/badge/apksigner-1F2937?style=flat-square)
-![Android Studio](https://img.shields.io/badge/Android_Studio-1F2937?style=flat-square&logo=androidstudio&logoColor=3DDC84)
-
-## Projects
+## Personal Projects
 
 ### [Android Security Assessment Toolkit](https://github.com/uday-g6/android-all-bypass)
-Fourteen read-only Frida modules that observe Android runtime security indicators, including root detection, certificate pinning, component exposure and native libraries. Includes a shared core, attach and spawn modes, and off-device tests.<br>
+Fourteen read-only Frida modules that observe Android runtime security indicators, including root detection, certificate pinning and component exposure. Tested for execution on an emulator; detection accuracy is not yet validated.<br>
 `JavaScript` `Frida` `ADB` · Status: alpha
 
-### [IVSL: iOS Virtual Security Lab](https://github.com/uday-g6/ivsl)
-A Linux-based iOS research platform that combines a simulated device environment with static IPA analysis, covering App Transport Security, entitlements, Mach-O binaries, secrets and privacy manifests.<br>
-`Python` `FastAPI` `YARA` `LIEF` · Status: early development
-
 ### [Android Security Field Manual](https://uday-g6.github.io/android-security-learning/)
-A study reference of 93 topics and 11 hands-on labs, from Android architecture and app components to safe testing practice. [View source](https://github.com/uday-g6/android-security-learning)<br>
+A study reference with 90+ topics and 11 guided labs, from Android architecture and app components to safe testing practice. [View source](https://github.com/uday-g6/android-security-learning)<br>
 `HTML` `GitHub Pages`
 
 ## Get in Touch
 
-I'm open to conversations about mobile application security, Application Security and Product Security roles.
+I'm open to conversations about Mobile Application Security, Application Security and Mobile VAPT roles.
 
 **Portfolio:** [udayg.netlify.app](https://udayg.netlify.app) · **LinkedIn:** [in/uday-g-](https://www.linkedin.com/in/uday-g-)
 
